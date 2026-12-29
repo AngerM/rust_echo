@@ -1,1 +1,1 @@
-web: ./target/release/rust_echo
+web: ./target/release/rust_echo start
